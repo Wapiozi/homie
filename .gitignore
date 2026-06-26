@@ -1,0 +1,13 @@
+# Swift / SwiftPM
+.build/
+*.swiftpm
+Package.resolved
+
+# Generated build artifacts
+Homie.app/
+*.iconset/
+Homie.icns
+
+# macOS
+.DS_Store
+**/.DS_Store

@@ -107,5 +107,11 @@ Swift 6 · SwiftUI + AppKit · `NSPanel` overlay · Accessibility API · zero ru
 ---
 
 <div align="center">
+
+Thanks for using this tool — feel free to **fork it** and open some **pull requests**.
+
 <sub>Built for people running more Claude agents than they can watch.</sub>
+
+Done by **Glebs Maksimovs**
+
 </div>
